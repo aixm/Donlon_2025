@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NDB features - Copy 02 -->
+<message:AIXMBasicMessage 
+  xmlns:message="http://www.aixm.aero/schema/5.1.1/message" 
+  xmlns:gts="http://www.isotc211.org/2005/gts" 
+  xmlns:gco="http://www.isotc211.org/2005/gco" 
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+  xmlns:gml="http://www.opengis.net/gml/3.2" 
+  xmlns:gss="http://www.isotc211.org/2005/gss" 
+  xmlns:aixm="http://www.aixm.aero/schema/5.1.1" 
+  xmlns:event="http://www.aixm.aero/schema/5.1.1/event" 
+  xmlns:gsr="http://www.isotc211.org/2005/gsr" 
+  xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+  xmlns:xlink="http://www.w3.org/1999/xlink" 
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:schemaLocation="http://www.aixm.aero/schema/5.1.1/message http://www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd 
+  http://www.aixm.aero/schema/5.1.1/event https://aixm.aero/schema/5.1.1/event/version_5.1.1-k/Event_Features.xsd" 
+  gml:id="NDB_Copy_02">
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.9f348846-8cf1-4b1c-93e7-79ad30c4cf14">
+      <gml:identifier codeSpace="urn:uuid:">9f348846-8cf1-4b1c-93e7-79ad30c4cf14</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>DOB</aixm:designator>
+          <aixm:name>DONEST 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_3">
+              <gml:pos>54.56422352896001 -34.32848958105364</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">55</aixm:elevation>
+              <aixm:geoidUndulation uom="M">20</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_9f348846-8cf1-4b1c-93e7-79ad30c4cf14_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 150 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">234</aixm:frequency>
+          <aixm:class>ENR</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.c8c586aa-1213-48c8-b51c-fe9b7d6305ff">
+      <gml:identifier codeSpace="urn:uuid:">c8c586aa-1213-48c8-b51c-fe9b7d6305ff</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>DRB</aixm:designator>
+          <aixm:name>DONNARD 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_3">
+              <gml:pos>55.432556858960005 -35.258001792638325</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">60</aixm:elevation>
+              <aixm:geoidUndulation uom="M">13</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>NO</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_c8c586aa-1213-48c8-b51c-fe9b7d6305ff_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 150 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">272</aixm:frequency>
+          <aixm:class>ENR</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.d46e73db-4a6d-4f12-a6c0-6b0d29a045ec">
+      <gml:identifier codeSpace="urn:uuid:">d46e73db-4a6d-4f12-a6c0-6b0d29a045ec</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>KB</aixm:designator>
+          <aixm:name>DONLON 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_3">
+              <gml:pos>54.777458528960004 -34.94424538537226</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">40</aixm:elevation>
+              <aixm:geoidUndulation uom="M">13</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_d46e73db-4a6d-4f12-a6c0-6b0d29a045ec_1_0_B_9">
+                  <aixm:note lang="ENG">Coverage: 45 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">411</aixm:frequency>
+          <aixm:class>L</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.1ee83dac-daaf-4e6b-83fc-fe01c71748b3">
+      <gml:identifier codeSpace="urn:uuid:">1ee83dac-daaf-4e6b-83fc-fe01c71748b3</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>SCB</aixm:designator>
+          <aixm:name>SCONE 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_3">
+              <gml:pos>54.76589019896001 -35.14511985027361</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">35</aixm:elevation>
+              <aixm:geoidUndulation uom="M">11.5</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_1ee83dac-daaf-4e6b-83fc-fe01c71748b3_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 45 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">360</aixm:frequency>
+          <aixm:class>L</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.05d46460-3518-4552-8ffc-c8fbe5f43a92">
+      <gml:identifier codeSpace="urn:uuid:">05d46460-3518-4552-8ffc-c8fbe5f43a92</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>ROB</aixm:designator>
+          <aixm:name>ROBINE 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_3">
+              <gml:pos>54.37422352896 -35.647797234157835</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">50</aixm:elevation>
+              <aixm:geoidUndulation uom="M">10</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_05d46460-3518-4552-8ffc-c8fbe5f43a92_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 250 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">365</aixm:frequency>
+          <aixm:class>ENR</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.52ae836a-acb7-4b93-8ad2-08a7ad8d21af">
+      <gml:identifier codeSpace="urn:uuid:">52ae836a-acb7-4b93-8ad2-08a7ad8d21af</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>RIB</aixm:designator>
+          <aixm:name>RICHMAAST 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_3">
+              <gml:pos>55.236890538960004 -34.4227274520691</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">100</aixm:elevation>
+              <aixm:geoidUndulation uom="M">15</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_52ae836a-acb7-4b93-8ad2-08a7ad8d21af_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 90 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">272</aixm:frequency>
+          <aixm:class>L</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.414e2f32-88b9-4f34-a4e6-b432c3622e37">
+      <gml:identifier codeSpace="urn:uuid:">414e2f32-88b9-4f34-a4e6-b432c3622e37</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>WNB</aixm:designator>
+          <aixm:name>WICHNOR/SLIPTON 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_3">
+              <gml:pos>53.957912308960005 -34.717509978708655</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">60</aixm:elevation>
+              <aixm:geoidUndulation uom="M">15</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_414e2f32-88b9-4f34-a4e6-b432c3622e37_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 45 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">332</aixm:frequency>
+          <aixm:class>L</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+  <message:hasMember>
+    <aixm:NDB gml:id="uuid.d9ea111d-7b9e-419e-925b-9e838fdc77c1">
+      <gml:identifier codeSpace="urn:uuid:">d9ea111d-7b9e-419e-925b-9e838fdc77c1</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:NDBTimeSlice gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_1">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_2">
+              <gml:beginPosition>2026-12-06T00:00:00Z</gml:beginPosition>
+              <gml:endPosition indeterminatePosition="unknown"/>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:designator>VB</aixm:designator>
+          <aixm:name>AKVIN 02</aixm:name>
+          <aixm:emissionClass>NONA2A</aixm:emissionClass>
+          <aixm:mobile>NO</aixm:mobile>
+          <aixm:magneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:magneticVariationAccuracy xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:dateMagneticVariation xsi:nil="true" nilReason="inapplicable"/>
+          <aixm:flightChecked>YES</aixm:flightChecked>
+          <aixm:location>
+            <aixm:ElevatedPoint srsName="urn:ogc:def:crs:EPSG::4326" gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_3">
+              <gml:pos>55.07922352896001 -35.649561017979735</gml:pos>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">40</aixm:elevation>
+              <aixm:geoidUndulation uom="M">15</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.1</aixm:verticalAccuracy>
+            </aixm:ElevatedPoint>
+          </aixm:location>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_4">
+              <aixm:type>OWN</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:53087605-82ad-407e-99a4-dc2fb7732108" xlink:title="ORG-AUTH NTL-AUTH DONLON MOT" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_5">
+              <aixm:type>OPERATE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:d1e48955-f9c2-468b-875c-ed18dea44cde" xlink:title="ORG-AUTH ATS DONATSA" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:authority>
+            <aixm:AuthorityForNavaidEquipment gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_6">
+              <aixm:type>SUPERVISE</aixm:type>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:theOrganisationAuthority xlink:href="urn:uuid:20b61b8b-c5d3-411a-9ded-1175ad8fdfd5" xlink:title="ORG-AUTH NTL-AUTH DONLON CAB" xlink:type="simple"/>
+            </aixm:AuthorityForNavaidEquipment>
+          </aixm:authority>
+          <aixm:monitoring>
+            <aixm:NavaidEquipmentMonitoring gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_7">
+              <aixm:timeInterval xsi:nil="true" nilReason="inapplicable"/>
+              <aixm:annotation xsi:nil="true"/>
+              <aixm:specialDateAuthority xsi:nil="true"/>
+              <aixm:monitored>YES</aixm:monitored>
+            </aixm:NavaidEquipmentMonitoring>
+          </aixm:monitoring>
+          <aixm:availability xsi:nil="true" nilReason="inapplicable"/> <!-- All NavaidEquipment components for this Navaid have the same availability, so the availability is only coded for the Navaid feature -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_8">
+              <aixm:propertyName xsi:nil="true"/>
+              <aixm:purpose>REMARK</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_d9ea111d-7b9e-419e-925b-9e838fdc77c1_1_0_B_9">
+                  <aixm:note lang="ENG">DOC: 45 KM</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <aixm:frequency uom="KHZ">391</aixm:frequency>
+          <aixm:class>L</aixm:class>
+          <aixm:emissionBand xsi:nil="true" nilReason="unknown"/>
+        </aixm:NDBTimeSlice>
+      </aixm:timeSlice>
+    </aixm:NDB>
+  </message:hasMember>
+</message:AIXMBasicMessage>

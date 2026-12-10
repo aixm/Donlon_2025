@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+  B NOTAMN
+  Q) EAAD/QATCA/IV/NBO/AE/210/460/5557N03901W022
+  A) EAKA B) 2701050000 C) 2701050500
+  E) TMA part MAGNETO TMA PART 1 EAMA1 (class C) and MAGNETO TMA PART 2 EAMA2 (class C) activated.
+-->
+
+<message:AIXMBasicMessage 
+  xmlns:message="http://www.aixm.aero/schema/5.1.1/message" 
+  xmlns:gml="http://www.opengis.net/gml/3.2" 
+  xmlns:aixm="http://www.aixm.aero/schema/5.1.1" 
+  xmlns:event="http://www.aixm.aero/schema/5.1.1/event" 
+  xmlns:xlink="http://www.w3.org/1999/xlink" 
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:schemaLocation="http://www.aixm.aero/schema/5.1.1/message http://www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd
+  http://www.aixm.aero/schema/5.1.1/event https://aixm.aero/schema/5.1.1/event/version_5.1.1-k/Event_Features.xsd"
+  gml:id="DN_ATSA.ACT_1_sector_activation_Copy-01">
+  
+  <message:hasMember>
+    <event:Event gml:id="uuid.c1f47830-d2b3-4a22-b886-f8ca4e23021e">
+      <gml:identifier codeSpace="urn:uuid:">c1f47830-d2b3-4a22-b886-f8ca4e23021e</gml:identifier>
+      <event:timeSlice>
+        <event:EventTimeSlice gml:id="id_25254d71-1b46-473a-a42b-9eebc28f80a4_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_25254d71-1b46-473a-a42b-9eebc28f80a4_1_0_B_1">
+              <gml:beginPosition>2027-01-05T00:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-05T05:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_25254d71-1b46-473a-a42b-9eebc28f80a4_1_0_B_2">
+              <gml:beginPosition>2027-01-05T00:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-05T05:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <event:name>TMA EAMA1 EAMA2</event:name>
+          <event:designator>DNOTAM</event:designator>
+          <event:scenario>ATSA.ACT</event:scenario>
+          <event:version>2.0</event:version>
+          <event:estimatedValidity xsi:nil="true"/>
+          <event:activity xsi:nil="true"/>
+          <event:summary xsi:nil="true"/>
+          <event:concernedAirspace xlink:href="urn:uuid:5fc8a853-67d2-4363-9b1b-78a6ee6a470c" xlink:title="EAAD FIR AMSWELL FIR" xlink:type="simple"/>
+          <event:concernedAirportHeliport xlink:href="urn:uuid:2a5ea7f6-0cc1-4fb9-938c-5e2275cfd60e" xlink:title="EAKA AKVIN/AKVIN 01" xlink:type="simple"/>
+          <event:parentEvent xsi:nil="true"/>
+          <event:causeEvent xsi:nil="true"/>
+          <event:container xsi:nil="true"/>
+          <event:notification>
+            <event:NOTAM gml:id="id_25254d71-1b46-473a-a42b-9eebc28f80a4_1_0_B_3">
+              <event:series>B</event:series>
+              <event:processed>NO</event:processed>
+              <event:publisher xlink:href="urn:uuid:b5dff1da-26c7-46c5-a45d-f3b458857026" xlink:title="LIIA NOF" xlink:type="simple"/>
+              <event:type>N</event:type>
+              <event:affectedFIR>EAAD</event:affectedFIR>
+              <event:selectionCode>QATCA</event:selectionCode>
+              <event:traffic>IV</event:traffic>
+              <event:purpose>NBO</event:purpose>
+              <event:scope>AE</event:scope>
+              <event:minimumFL uom="FL">210</event:minimumFL>
+              <event:maximumFL uom="FL">460</event:maximumFL>
+              <event:coordinates>5557N03901W</event:coordinates>
+              <event:radius uom="NM">022</event:radius>
+              <event:location>EAKA</event:location>
+              <event:effectiveStart>2701050000</event:effectiveStart>
+              <event:effectiveEnd>2701050500</event:effectiveEnd>
+              <event:estimatedEnd>NO</event:estimatedEnd>
+              <event:permanent>NO</event:permanent>
+              <event:text lang="ENG">TMA part MAGNETO TMA PART 1 EAMA1 (class C) and MAGNETO TMA PART 2 EAMA2 (class C) activated.</event:text>
+            </event:NOTAM>
+          </event:notification>
+          <event:provider xlink:href="urn:uuid:b5dff1da-26c7-46c5-a45d-f3b458857026" xlink:title="LIIA NOF" xlink:type="simple"/>
+          <event:annotation xsi:nil="true"/>
+        </event:EventTimeSlice>
+      </event:timeSlice>
+    </event:Event>
+  </message:hasMember>
+  
+  <!-- EAMA1 MAGNETO TMA PART 1 -->
+  <message:hasMember>
+    <aixm:Airspace gml:id="uuid.b1916bf7-291d-4eab-a4a5-d40362fb640b">
+      <gml:identifier codeSpace="urn:uuid:">b1916bf7-291d-4eab-a4a5-d40362fb640b</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:AirspaceTimeSlice gml:id="id_da617c16-581d-420e-ad6d-ee28cc5c5549_1_0_T">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_da617c16-581d-420e-ad6d-ee28cc5c5549_1_0_T_1">
+              <gml:beginPosition>2027-01-05T00:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-05T05:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>TEMPDELTA</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <!-- The activation status of the airspace during the event -->
+          <aixm:activation>
+            <aixm:AirspaceActivation gml:id="id_da617c16-581d-420e-ad6d-ee28cc5c5549_1_0_T_2">
+              <aixm:status>ACTIVE</aixm:status>
+              <aixm:levels>
+                <aixm:AirspaceLayer gml:id="id_da617c16-581d-420e-ad6d-ee28cc5c5549_1_0_T_3">
+                  <aixm:upperLimit>CEILING</aixm:upperLimit>
+                  <aixm:lowerLimit>FLOOR</aixm:lowerLimit>
+                </aixm:AirspaceLayer>
+              </aixm:levels>
+            </aixm:AirspaceActivation>
+          </aixm:activation>
+          <!-- The link to the event -->
+          <aixm:extension>
+            <event:AirspaceExtension gml:id="id_da617c16-581d-420e-ad6d-ee28cc5c5549_1_0_T_4">
+              <event:theEvent xlink:href="urn:uuid:c1f47830-d2b3-4a22-b886-f8ca4e23021e" xlink:title="TMA EAMA1 EAMA2 DNOTAM ATSA.ACT" xlink:type="simple"/>
+            </event:AirspaceExtension>
+          </aixm:extension>
+        </aixm:AirspaceTimeSlice>
+      </aixm:timeSlice>
+    </aixm:Airspace>
+  </message:hasMember>
+  
+  <!-- EAMA2 MAGNETO TMA PART 2 -->
+  <message:hasMember>
+    <aixm:Airspace gml:id="uuid.b7c3c63b-79a1-410c-bba0-7da1432c7546">
+      <gml:identifier codeSpace="urn:uuid:">b7c3c63b-79a1-410c-bba0-7da1432c7546</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:AirspaceTimeSlice gml:id="id_e0a0de10-b702-489c-8283-076711c4d058_1_0_T">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_e0a0de10-b702-489c-8283-076711c4d058_1_0_T_1">
+              <gml:beginPosition>2027-01-05T00:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-05T05:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>TEMPDELTA</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <!-- The activation status of the airspace during the event -->
+          <aixm:activation>
+            <aixm:AirspaceActivation gml:id="id_e0a0de10-b702-489c-8283-076711c4d058_1_0_T_2">
+              <aixm:status>ACTIVE</aixm:status>
+              <aixm:levels>
+                <aixm:AirspaceLayer gml:id="id_e0a0de10-b702-489c-8283-076711c4d058_1_0_T_3">
+                  <aixm:upperLimit>CEILING</aixm:upperLimit>
+                  <aixm:lowerLimit>FLOOR</aixm:lowerLimit>
+                </aixm:AirspaceLayer>
+              </aixm:levels>
+            </aixm:AirspaceActivation>
+          </aixm:activation>
+          <!-- The link to the event -->
+          <aixm:extension>
+            <event:AirspaceExtension gml:id="id_e0a0de10-b702-489c-8283-076711c4d058_1_0_T_4">
+              <event:theEvent xlink:href="urn:uuid:c1f47830-d2b3-4a22-b886-f8ca4e23021e" xlink:title="TMA EAMA1 EAMA2 DNOTAM ATSA.ACT" xlink:type="simple"/>
+            </event:AirspaceExtension>
+          </aixm:extension>
+        </aixm:AirspaceTimeSlice>
+      </aixm:timeSlice>
+    </aixm:Airspace>
+  </message:hasMember>
+  
+</message:AIXMBasicMessage>

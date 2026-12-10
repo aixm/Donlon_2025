@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+  A NOTAMN
+  Q) EAAD/QMNLC/IV/NBO/A/000/999/5446N03907W005
+  A) EADA B) 2701121000 C) 2701141600
+  D) Daily 1000-1600
+  E) Apron A closed S of terminal building and aircraft stand 9
+  due to aircraft static display.
+  Closed area is delimited by crowd control barriers.
+  Schedule applicable only during fair weather.
+-->
+
+<message:AIXMBasicMessage 
+  xmlns:message="http://www.aixm.aero/schema/5.1.1/message"
+  xmlns:gml="http://www.opengis.net/gml/3.2" 
+  xmlns:aixm="http://www.aixm.aero/schema/5.1.1"
+  xmlns:event="http://www.aixm.aero/schema/5.1.1/event" 
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:schemaLocation="http://www.aixm.aero/schema/5.1.1/message http://www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd 
+  http://www.aixm.aero/schema/5.1.1/event https://aixm.aero/schema/5.1.1/event/version_5.1.1-k/Event_Features.xsd"
+  gml:id="DN_APE.CLS_2_apron_portion_closed_all-properties_daily-schedule-with-note_Copy-01">
+  
+  <message:hasMember>
+    <event:Event gml:id="uuid.f510793f-e425-4277-92aa-707f94bc0828">
+      <gml:identifier codeSpace="urn:uuid:">f510793f-e425-4277-92aa-707f94bc0828</gml:identifier>
+      <event:timeSlice>
+        <event:EventTimeSlice gml:id="id_0ab39535-b830-4f5c-bea6-5f82f391520c_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_0ab39535-b830-4f5c-bea6-5f82f391520c_1_0_B_1">
+              <gml:beginPosition>2027-01-12T10:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-14T16:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_0ab39535-b830-4f5c-bea6-5f82f391520c_1_0_B_2">
+              <gml:beginPosition>2027-01-12T10:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-14T16:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <event:name>EADA APRON A</event:name>
+          <event:designator>DNOTAM</event:designator>
+          <event:scenario>APE.CLS</event:scenario>
+          <event:version>2.0</event:version>
+          <event:estimatedValidity xsi:nil="true"/>
+          <event:activity xsi:nil="true"/>
+          <event:summary xsi:nil="true"/>
+          <event:concernedAirspace xlink:href="urn:uuid:5fc8a853-67d2-4363-9b1b-78a6ee6a470c" xlink:title="EAAD FIR AMSWELL FIR" xlink:type="simple"/>
+          <event:concernedAirportHeliport xlink:href="urn:uuid:35aadb96-8cbf-4cfe-9bbe-190efac3cf95" xlink:title="EADA DONLON/INTL. 01" xlink:type="simple"/>
+          <event:parentEvent xsi:nil="true"/>
+          <event:causeEvent xsi:nil="true"/>
+          <event:container xsi:nil="true"/>
+          <event:notification>
+            <event:NOTAM gml:id="id_0ab39535-b830-4f5c-bea6-5f82f391520c_1_0_B_3">
+              <event:series>A</event:series>
+              <event:processed>NO</event:processed>
+              <event:publisher xlink:href="urn:uuid:b5dff1da-26c7-46c5-a45d-f3b458857026" xlink:title="LIIA NOF" xlink:type="simple"/>
+              <event:type>N</event:type>
+              <event:affectedFIR>EAAD</event:affectedFIR>
+              <event:selectionCode>QMNLC</event:selectionCode>
+              <event:traffic>IV</event:traffic>
+              <event:purpose>NBO</event:purpose>
+              <event:scope>A</event:scope>
+              <event:minimumFL uom="FL">000</event:minimumFL>
+              <event:maximumFL uom="FL">999</event:maximumFL>
+              <event:coordinates>5446N03907W</event:coordinates>
+              <event:radius uom="NM">005</event:radius>
+              <event:location>EADA</event:location>
+              <event:effectiveStart>2701121000</event:effectiveStart>
+              <event:effectiveEnd>2701141600</event:effectiveEnd>
+              <event:estimatedEnd>NO</event:estimatedEnd>
+              <event:permanent>NO</event:permanent>
+              <event:schedule>Daily 1000-1600</event:schedule>
+              <event:text lang="ENG">Apron A closed S of terminal building and aircraft stand 9
+due to aircraft static display.
+Closed area is delimited by crowd control barriers.
+Schedule applicable only during fair weather.</event:text>
+            </event:NOTAM>
+          </event:notification>
+          <event:provider xlink:href="urn:uuid:b5dff1da-26c7-46c5-a45d-f3b458857026" xlink:title="LIIA NOF" xlink:type="simple"/>
+          <event:annotation xsi:nil="true"/>
+        </event:EventTimeSlice>
+      </event:timeSlice>
+    </event:Event>
+  </message:hasMember>
+  
+  <message:hasMember>
+    <aixm:ApronElement gml:id="uuid.43d565a3-e889-4880-96b1-8212b8c18a4f">
+      <gml:identifier codeSpace="urn:uuid:">43d565a3-e889-4880-96b1-8212b8c18a4f</gml:identifier>
+      <aixm:timeSlice>
+        <aixm:ApronElementTimeSlice gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B">
+          <gml:validTime>
+            <gml:TimePeriod gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_1">
+              <gml:beginPosition>2027-01-12T10:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-14T16:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </gml:validTime>
+          <aixm:interpretation>BASELINE</aixm:interpretation>
+          <aixm:sequenceNumber>1</aixm:sequenceNumber>
+          <aixm:correctionNumber>0</aixm:correctionNumber>
+          <aixm:featureLifetime>
+            <gml:TimePeriod gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_2">
+              <gml:beginPosition>2027-01-12T10:00:00Z</gml:beginPosition>
+              <gml:endPosition>2027-01-14T16:00:00Z</gml:endPosition>
+            </gml:TimePeriod>
+          </aixm:featureLifetime>
+          <aixm:associatedApron xlink:href="urn:uuid:99583d6a-2b8e-4d60-a2f7-ab8b81ce8c16" xlink:title="EADA APRON A" xlink:type="simple"/>
+          <!-- Geometry -->
+          <aixm:extent>
+            <aixm:ElevatedSurface gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_3" srsName="urn:ogc:def:crs:EPSG::4326">
+              <gml:patches>
+                <gml:PolygonPatch>
+                  <gml:exterior>
+                    <gml:Ring>
+                      <gml:curveMember>
+                        <aixm:Curve gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_4">
+                          <gml:segments>
+                            <gml:GeodesicString>
+                              <gml:posList>54.763859351913 -39.1155717828697 54.7637652169424 -39.1172009537988 54.763488595469 -39.1171464437849
+                                54.7634114447452 -39.1168898461790 54.7635259862173 -39.1151523925338 54.763528830 -39.1151586825 54.7635342599
+                                -39.1151710694 54.7635397831 -39.1151833326 54.7635453988 -39.115195468 54.7635511068 -39.1152074760 54.7635569055
+                                -39.1152193530 54.7635627948 -39.1152310956 54.7635687719 -39.1152427054 54.7635748369 -39.1152541778 54.7635809888
+                                -39.1152655096 54.7635872268 -39.1152767025 54.7635935489 -39.115287752 54.7635999553 -39.1152986559 54.7636064431
+                                -39.1153094150 54.7636130124 -39.1153200245 54.7636196622 -39.1153304826 54.7636263907 -39.115340791 54.7636331971
+                                -39.1153509437 54.7636400804 -39.1153609421 54.7636470387 -39.1153707816 54.7636540713 -39.1153804637 54.7636611771
+                                -39.1153899838 54.7636683553 -39.1153993422 54.7636756031 -39.1154085355 54.7636829205 -39.1154175638 54.7636903066
+                                -39.1154264256 54.7636977588 -39.1154351179 54.763705276 -39.1154436407 54.7637128584 -39.1154519908 54.7637205031
+                                -39.1154601684 54.7637282092 -39.1154681720 54.7637359759 -39.1154759983 54.7637438014 -39.1154836490 54.7637516846
+                                -39.1154911196 54.7637596239 -39.1154984114 54.7637676175 -39.1155055216 54.7637756652 -39.1155124502 54.7637837644
+                                -39.1155191940 54.7637919142 -39.1155257532 54.7638001137 -39.1155321277 54.7638083601 -39.1155383128 54.7638166535
+                                -39.115544312 54.7638249921 -39.1155501217 54.7638333731 -39.1155557408 54.7638417965 -39.1155611692 54.7638502615
+                                -39.1155664053 54.7638587644 -39.1155714493 54.763859351913 -39.1155717828697</gml:posList>
+                            </gml:GeodesicString>
+                          </gml:segments>
+                        </aixm:Curve>
+                      </gml:curveMember>
+                    </gml:Ring>
+                  </gml:exterior>
+                </gml:PolygonPatch>
+              </gml:patches>
+              <aixm:horizontalAccuracy uom="M">0.5</aixm:horizontalAccuracy>
+              <aixm:elevation uom="M">28</aixm:elevation>
+              <aixm:geoidUndulation uom="M">11.5</aixm:geoidUndulation>
+              <aixm:verticalDatum>EGM_96</aixm:verticalDatum>
+              <aixm:verticalAccuracy uom="M">0.5</aixm:verticalAccuracy>
+            </aixm:ElevatedSurface>
+          </aixm:extent>
+          <!-- Location and Extent Description -->
+          <aixm:annotation>
+            <aixm:Note gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_5">
+              <aixm:propertyName>extent</aixm:propertyName>
+              <aixm:purpose>DESCRIPTION</aixm:purpose>
+              <aixm:translatedNote>
+                <aixm:LinguisticNote gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_6">
+                  <aixm:note>S of terminal building and aircraft stand 9</aixm:note>
+                </aixm:LinguisticNote>
+              </aixm:translatedNote>
+            </aixm:Note>
+          </aixm:annotation>
+          <!-- The availability status of the apron portion during the event -->
+          <aixm:availability>
+            <aixm:ApronAreaAvailability gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_7">
+              <!-- Schedule -->
+              <aixm:timeInterval>
+                <aixm:Timesheet gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_8">
+                  <aixm:timeReference>UTC</aixm:timeReference>
+                  <aixm:day>ANY</aixm:day>
+                  <aixm:startTime>10:00</aixm:startTime>
+                  <aixm:endTime>16:00</aixm:endTime>
+                  <aixm:daylightSavingAdjust>NO</aixm:daylightSavingAdjust>
+                  <aixm:excluded>NO</aixm:excluded>
+                </aixm:Timesheet>
+              </aixm:timeInterval>
+              <!-- Reason -->
+              <aixm:annotation>
+                <aixm:Note gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_9">
+                  <aixm:propertyName>operationalStatus</aixm:propertyName>
+                  <aixm:purpose>REMARK</aixm:purpose>
+                  <aixm:translatedNote>
+                    <aixm:LinguisticNote gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_10">
+                      <aixm:note>aircraft static display</aixm:note>
+                    </aixm:LinguisticNote>
+                  </aixm:translatedNote>
+                </aixm:Note>
+              </aixm:annotation>
+              <!-- Note -->
+              <aixm:annotation>
+                <aixm:Note gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_11">
+                  <aixm:purpose>REMARK</aixm:purpose>
+                  <aixm:translatedNote>
+                    <aixm:LinguisticNote gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_12">
+                      <aixm:note>Closed area is delimited by crowd control barriers</aixm:note>
+                    </aixm:LinguisticNote>
+                  </aixm:translatedNote>
+                </aixm:Note>
+              </aixm:annotation>
+              <!-- Schedule Note -->
+              <aixm:annotation>
+                <aixm:Note gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_13">
+                  <aixm:propertyName>timeInterval</aixm:propertyName>
+                  <aixm:purpose>REMARK</aixm:purpose>
+                  <aixm:translatedNote>
+                    <aixm:LinguisticNote gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_14">
+                      <aixm:note>Schedule applicable only during fair weather</aixm:note>
+                    </aixm:LinguisticNote>
+                  </aixm:translatedNote>
+                </aixm:Note>
+              </aixm:annotation>
+              <aixm:operationalStatus>CLOSED</aixm:operationalStatus>
+            </aixm:ApronAreaAvailability>
+          </aixm:availability>
+          <!-- The link to the event -->
+          <aixm:extension>
+            <event:ApronElementExtension gml:id="id_d29d7512-2ba6-410c-acda-3d8e0fc64c97_1_0_B_15">
+              <event:theEvent xlink:href="urn:uuid:f510793f-e425-4277-92aa-707f94bc0828" xlink:title="EADA APRON A DNOTAM APE.CLS" xlink:type="simple"/>
+            </event:ApronElementExtension>
+          </aixm:extension>
+        </aixm:ApronElementTimeSlice>
+      </aixm:timeSlice>
+    </aixm:ApronElement>
+  </message:hasMember>
+  
+</message:AIXMBasicMessage>
